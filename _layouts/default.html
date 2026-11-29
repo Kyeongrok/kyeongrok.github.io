@@ -69,6 +69,8 @@
             {% if section == "guide" %}class="active"{% endif %}
             {% if page.ref == "guides" %}aria-current="page"{% endif %}
         >{{ t.nav_guides }}</a>
+        {% comment %} 대항해시대3 위키 — 따로 짓는 Starlight 사이트(Kyeongrok/dh3-wiki)라 이 레이아웃 밖으로 나간다 {% endcomment %}
+        <a href="/dh3-wiki/">{{ t.nav_wiki }}</a>
         <a
             class="external"
             href="https://krksap.tistory.com"
